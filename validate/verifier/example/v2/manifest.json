@@ -1,0 +1,21 @@
+{
+ "snapshot": "v2",
+ "schema": [
+  "0",
+  "1"
+ ],
+ "models": {
+  "A": "predictions_A.csv",
+  "B": "predictions_B.csv"
+ },
+ "sha256": {
+  "labels.csv": "769c018d7c5580e408d5f3363989cda950bf8a99396030f39b93a048bc6a94c8",
+  "predictions_A.csv": "e7b21c2b35c69b8c4e44fc9ee46fb6ade214553d4f1b52ed8a6789236fc9c437",
+  "predictions_B.csv": "b2ceabec876b7cdf6741cb1b93626b24a1ca5d2ab2e5cad21dcb87c1d8285b02",
+  "table.json": "1bde96b87cd222442a09d1910a0e4666adc8be552ba886b47a0cf7f0a5f75481"
+ },
+ "note": "contrived test change of id 2 (0 to 1), not a real correction",
+ "parent": "v1",
+ "source_text_sha256": "5124c0fb24742614bbaf223fa6843d8c150f66cbb68e58a396b19b63af2e0967",
+ "transforms": []
+}

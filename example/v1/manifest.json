@@ -1,0 +1,21 @@
+{
+ "snapshot": "v1",
+ "schema": [
+  "0",
+  "1"
+ ],
+ "models": {
+  "A": "predictions_A.csv",
+  "B": "predictions_B.csv"
+ },
+ "sha256": {
+  "labels.csv": "7e8abb29f2e6cab5bbabea08922ad5c91a1208efcc5c907ec447b2b5b950bb2f",
+  "predictions_A.csv": "183f7d69952ce3165f367e6593cc70ddafb9677466c0b88417f0fb59fbdd7e68",
+  "predictions_B.csv": "af12b84bfa4117a97a200d0c564f120c8f685f64c52e2527ae5304fdc4e4878e",
+  "table.json": "462e00b2986ebbbbf1df390a7d29106364562dc2faa6e06bf2f89488b804e9cc"
+ },
+ "note": "fixture written by the MARSAD team (CC0)",
+ "parent": null,
+ "source_text_sha256": "5124c0fb24742614bbaf223fa6843d8c150f66cbb68e58a396b19b63af2e0967",
+ "transforms": []
+}

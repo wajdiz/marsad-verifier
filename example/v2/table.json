@@ -1,0 +1,20 @@
+{
+ "A": {
+  "accuracy": "1.0",
+  "macro_f1": "1.0",
+  "accuracy_rounded": 1.0,
+  "macro_f1_rounded": 1.0,
+  "errors": [],
+  "made_by": "MARSAD Bench engine.metrics"
+ },
+ "B": {
+  "accuracy": "0.75",
+  "macro_f1": "0.7333333333333334",
+  "accuracy_rounded": 0.75,
+  "macro_f1_rounded": 0.733,
+  "errors": [
+   "2"
+  ],
+  "made_by": "MARSAD Bench engine.metrics"
+ }
+}
