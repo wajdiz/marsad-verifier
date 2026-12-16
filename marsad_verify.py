@@ -19,6 +19,7 @@ It recomputes every number from labels and predictions and refuses to score when
 Exit 0 = everything matches, 1 = a mismatch or refusal (the reasons are printed), 2 = the folder cannot be read.
 """
 import csv, hashlib, json, os, sys
+from collections import Counter
 from fractions import Fraction
 
 VERSION = "marsad-verify-1"
@@ -77,7 +78,7 @@ def verify(folder):
     schema = [str(x) for x in man["schema"]]
     _, lab = read_csv(os.path.join(folder, "labels.csv"))
     ids = [r["id"] for r in lab]
-    dup = sorted({i for i in ids if ids.count(i) > 1})
+    dup = sorted(i for i, n in Counter(ids).items() if n > 1)
     if dup:
         problems.append("duplicate ids in labels: %s" % ", ".join(dup))
     gold = {r["id"]: r["gold"] for r in lab}
@@ -97,7 +98,7 @@ def verify(folder):
         if meta.get("snapshot") != man["snapshot"]:
             problems.append("%s: predictions are for snapshot %r, this is %r" % (model, meta.get("snapshot"), man["snapshot"])); continue
         pids = [r["id"] for r in rows]
-        pd = sorted({i for i in pids if pids.count(i) > 1}); unk = sorted(set(pids) - set(gold)); miss = sorted(set(gold) - set(pids))
+        pd = sorted(i for i, n in Counter(pids).items() if n > 1); unk = sorted(set(pids) - set(gold)); miss = sorted(set(gold) - set(pids))
         for what, ks in (("duplicate ids", pd), ("unknown ids", unk), ("missing predictions for ids", miss)):
             if ks:
                 problems.append("%s: %s %s" % (model, what, ", ".join(ks)))
