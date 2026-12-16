@@ -1,6 +1,6 @@
 # MARSAD offline verifier
 
-This repository accompanies the paper *MARSAD: An Integrated Multilingual NLP Workbench from Data Discovery to Reproducible Research* (ACL System Demonstrations). It holds the parts of MARSAD's evaluation that anyone can run without MARSAD.
+This repository accompanies the paper *MARSAD: A Multilingual NLP Workbench for Traceable and Reproducible Research* (ACL System Demonstrations). It holds the parts of MARSAD's evaluation that anyone can run without MARSAD.
 
 ## Check a results table
 
